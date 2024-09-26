@@ -19,15 +19,29 @@ RMF is a US federal government standard for risk management to help secure infor
 
 ### 1. Prepare 
 
-### 2. Catergorize 
+* Establishing a context and priorities for managing security and privacy risk at organizational and system levels
+
+### 2. Categorize 
+
+* categorize the information system and the information processed, stored and transmitted by that system based on an impact analysis. 
 
 ### 3. Select 
 
+* Select the initial set of baseline security controls for the information system
+
 ### 4. Implement 
+
+* Implement the security controls identified in step 3 
 
 ### 5. Assess 
 
+* a third party accesses the controls and verifies that the controls are properly applied to the system. 
+
 ### 6. Authorize 
 
+* The information system is granted or denied an Authorization to Operate (ATO)
+
 ### 7. Monitor
+
+* Monitor the security controls in the information system continuously
 
