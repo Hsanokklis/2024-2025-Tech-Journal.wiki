@@ -21,5 +21,6 @@ Otherwise known as a risk heat map, is a form of risk assessment that is perform
 
 ![image](https://github.com/user-attachments/assets/d807f77b-b775-4ee9-b421-54a09c9a61ea)
 
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
  
 
