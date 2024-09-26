@@ -6,7 +6,7 @@
 * Measures that protect and defend information and information systems by ensuring their availability, integrity, authentication, confidentiality, and non-repudiation. These measures include providing for restoration of information systems by incorporating protection, detection, and reaction capabilities.
 
 ## Ways in which we can "assure information" 
-* [[Information governance]] 
+* [[Information Governance]] 
 * [[Controls]]
 
 
