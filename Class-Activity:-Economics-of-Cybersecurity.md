@@ -28,7 +28,7 @@ The DDos attack on Dyn from the Mirai botnet cost device owners around $323,000.
 
 https://www.zdnet.com/article/mirai-botnet-attack-against-krebsonsecurity-cost-device-owners-300000/
 
-
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
 
 
 
