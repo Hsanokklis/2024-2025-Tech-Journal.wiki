@@ -39,3 +39,9 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 
 
 # Week 4 and 5: Risk Management and Decision Making
+
+### [[Risk Management Framework]]
+  * [[Risk Assessment steps]] 
+  * [[Risk Treatment Strategies]] 
+  
+
