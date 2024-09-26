@@ -23,4 +23,9 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 
 # Week 3: Bias 
 
+### Types of Bias in Cybersecurity
+
+### [[Class Activity: Bias in Cybersecurity]]
+
+
 # Week 4 and 5: Risk Management and Decision Making
