@@ -8,6 +8,8 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
  * [[Controls]]
  * [[Information Governance]]
 
+### [[Class Activity: College Information Security]]
+
 # Week 2: Economics of Cybersecurity 
 
 # Week 3: Bias 
