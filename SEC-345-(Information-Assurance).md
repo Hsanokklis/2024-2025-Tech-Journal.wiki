@@ -24,7 +24,8 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 # Week 3: Bias 
 
 ### [[Bias in Cybersecurity]]
- * [[Cognitive vs Motivational Bias]] 
+ * [[Cognitive and Motivational Bias]] 
+ * [[Motivation Bias]]
  * [[Nonverbal Bias]]
  * [[Affinity Bias]] 
  * [[Halo/Horns Effect]] 
