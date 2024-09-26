@@ -12,6 +12,15 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 
 # Week 2: Economics of Cybersecurity 
 
+* [[Malicious Cyber Activity and Attackers]] 
+* [[Challenges of Tracking Costs in Cybersecurity]] 
+* [[Data Breaches]]
+* [[Cyber Data Insurance]]
+* [[Lack of Investment]]
+
+### [[Class Activity: Economics of Cybersecurity]]
+
+
 # Week 3: Bias 
 
 # Week 4 and 5: Risk Management and Decision Making
