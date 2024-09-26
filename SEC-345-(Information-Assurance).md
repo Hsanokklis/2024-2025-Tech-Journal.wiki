@@ -44,6 +44,7 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
   * [[Intro to Risk Assessments]]
   * [[Risk Analysis - Inherent Risk]] 
   * [[Risk Assessment Types]]
+  * [[Risk Assessment Steps]]
   * [[Risk Register]] 
   * [[Risk Treatment Strategies]] 
   * [[Risk Acceptance]] 
