@@ -7,5 +7,5 @@
 
 * The **processes**, **roles and policies**, **standards**, and **metrics** that ensure the **effective and efficient use of information** in enabling an organization to achieve its goals
 
-_[back]()_
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
  
