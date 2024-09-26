@@ -42,7 +42,15 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 
 ### [[Risk Management Framework]]
   * [[Intro to Risk Assessments]]
-  * [[Risk Assessment steps]] 
+  * [[Risk Analysis - Inherent Risk]] 
+  * [[Risk Assessment Types]]
+  * [[Risk Register]] 
   * [[Risk Treatment Strategies]] 
+  * [[Risk Acceptance]] 
+  * [[Risk Avoidance]] 
+  * [[Risk Transference]] 
+  * [[Risk Mitigation]] 
+  * [[Continuous Monitoring]]
+
   
 
