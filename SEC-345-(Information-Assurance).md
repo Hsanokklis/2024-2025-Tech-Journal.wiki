@@ -1,0 +1,15 @@
+_This page will detail key terms and notes from assignments and lectures each week_
+
+_Click [here]() to go back to the main homepage!_
+
+# Week 1: Legislation
+
+### [[What is Information Assurance]]
+ * [[Controls]]
+ * [[Information Governance]]
+
+# Week 2: Economics of Cybersecurity 
+
+# Week 3: Bias 
+
+# Week 4 and 5: Risk Management and Decision Making
