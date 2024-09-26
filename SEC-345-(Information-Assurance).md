@@ -23,7 +23,15 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 
 # Week 3: Bias 
 
-### Types of Bias in Cybersecurity
+### [[Bias in Cybersecurity]]
+ * [[Cognitive and Motivational Bias]] 
+ * [[Nonverbal Bias]]
+ * [[Affinity Bias]] 
+ * [[Halo/Horns Effect]] 
+ * [[Similarity Bias]]
+ * [[Contrast Effect]] 
+ * [[Attribution Bias]] 
+ * [[Confirmation Bias]]
 
 ### [[Class Activity: Bias in Cybersecurity]]
 
