@@ -1,6 +1,6 @@
 _This page will detail key terms and notes from assignments and lectures each week_
 
-_Click [here]() to go back to the main homepage!_
+_Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go back to the main homepage!_
 
 # Week 1: Legislation
 
