@@ -47,10 +47,7 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
   * [[Risk Assessment Steps]]
   * [[Risk Register]] 
   * [[Risk Treatment Strategies]] 
-  * [[Risk Acceptance]] 
-  * [[Risk Avoidance]] 
-  * [[Risk Transference]] 
-  * [[Risk Mitigation]] 
+
   * [[Continuous Monitoring]]
 
   
