@@ -32,7 +32,8 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
  * [[Similarity Bias]]
  * [[Contrast Effect]] 
  * [[Attribution Bias]] 
- * [[Confirmation Bias]]
+ * [[Confirmation Bias]] 
+ * [[Conformity Bias]]
 
 ### [[Class Activity: Bias in Cybersecurity]]
 
