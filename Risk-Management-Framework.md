@@ -45,3 +45,4 @@ RMF is a US federal government standard for risk management to help secure infor
 
 * Monitor the security controls in the information system continuously
 
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
