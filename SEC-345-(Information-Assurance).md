@@ -50,5 +50,13 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 
   * [[Continuous Monitoring]]
 
+# Week 9: Regulatory Controls Presentation Notes 
+
+* [[CCPA]] 
+* [[DOL Cybersecurity Best Practices]] 
+* [[GLBA & SOX]] 
+* [[HIPAA]] 
+* [[NYDFS]]
+* [[PCI DSS]]
   
 
