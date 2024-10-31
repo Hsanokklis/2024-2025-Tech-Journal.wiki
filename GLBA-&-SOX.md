@@ -52,6 +52,10 @@
 
 ![image](https://github.com/user-attachments/assets/546fe5bd-6b51-40c0-bee9-56104ef02ea7)
 
+## Negatives of GBLA 
+![image](https://github.com/user-attachments/assets/bd0710c1-c498-4a3e-96d8-d15514abdec7)
+
+
 
 
 
