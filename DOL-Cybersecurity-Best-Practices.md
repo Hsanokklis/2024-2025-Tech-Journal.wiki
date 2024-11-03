@@ -1,33 +1,90 @@
 ## History and Background 
 
-![image](https://github.com/user-attachments/assets/a7c3d741-e8c2-49af-9622-f013e8e5507a)
+* released on April 21st 2021 by the Department of Labor 
+* Lays guidelines to protect pensions 
+* Applies to those in ERISA _(Employee Retirement Income Security Act of 1974)_
+* Split into 3 different pieces 
+* After the release, the DOL bumped their audit amounts up. 
 
 ## General Description 
 
-![image](https://github.com/user-attachments/assets/032f7151-e69e-4431-9dad-148e227c9fc7)
+* DOL is a guideline 
+* Overviews things such as service providers, online security, and best practices 
+* Sets requirements for companies to follow 
+* Targets issues such as cybersecurity plans, IT roles and responsibilities, data storage, security, etc. 
 
 ## Who must comply 
 
-![image](https://github.com/user-attachments/assets/d90de83f-aafd-4a9f-8c2b-f716c8892109)
+* Any Organization that manages an employees benefits program such as: 
+  * Health insurance 
+  * Welfare 
+  * Pension 
+  * 401K 
 
-![image](https://github.com/user-attachments/assets/9d4ef85a-22df-463d-bd56-5b86fe3e8a1c)
+## Have a Clear and Documented Cybersecurity Plan 
+* A well documented programs helps protect the IT security of an organization 
+* Steps include: 
+  * Identify 
+  * Protect 
+  * Detect/Respond 
+  * Recover 
+  * Disclose  
+  * Restore 
 
-![image](https://github.com/user-attachments/assets/6cd386f8-621e-4381-b66e-33233d586d9a)
+## Have a Third Party Audit and Run Risk Assessments
+* Having a third party audit your systems provides an unbiased look at the security of the systems 
+* The audits need to include: 
+   * Analyses or review of the party's cybersecurity practices by a third party 
+   * Audit reports prepared and conducted in accordance with appropriate standards.  
+   * Documented corrections of any weaknesses identified 
 
-![image](https://github.com/user-attachments/assets/ff9af8d6-b550-41eb-a48b-352183469fc1)
+## Encrypt Sensitive Data 
+* Data encryption can protect private information 
+* A system should implement current, prudent standards for: 
+   * Encryption keys 
+   * message authentication 
+   * hashing
+* This protects the confidentiality and integrity of the data at rest or in transit.
+
 
 ## Enforcement Mechanisms
 
-![image](https://github.com/user-attachments/assets/136b4928-9e9f-4cf3-b05c-206711349f2d)
+The DOL asked for a broad request of policies, procedures or guidelines relating to: 
+  * Data governance, classification and disposal 
+  * The implementation of access controls and identity management, including any use of multifactor authentication. 
+  * The processes for business continuity disaster recovery and incident response.
+  * The assessment of security risks 
+  * Data privacy 
+  * Management of vendors and third party service providers, includes notif. protocols for cybersecurity events and use of data for any purpose other than direct performance of their duties. 
+* Cybersecurity awareness training and encryption to protect all sensitive data transmitted stored or in transit.
 
 ## Consequences of not complying 
 
-![image](https://github.com/user-attachments/assets/360a294c-6455-498a-a9bb-cb2c2679e3be)
+Consequences of not being compliant can be detrimental, this can include up to heavy fines, disruptions, and fill on cyber-attacks for malicious agents. Some specifics include: 
+  * fines up to $100,000 per violation under the Gramm-Leach-Bliley Act (GLBA) 
+  * HIPPA can hit you up to fines up to $50,000 per violation, with an annual max of $1.5 million. 
+  * Cyberattacks that shut own operations on average cost $1.1 million according to Pomeron Insitite.
+* Your company's reputation could be tarnished as, according to Cisco, 49% of consumers lose trust in a brand after a data breach. 
+* When the Equifax branch happened, they had to pay a $575 million fine to the FTC. 
 
 ## Benefits of DOL Best Practices
 
-![image](https://github.com/user-attachments/assets/a09cba23-8ab1-437d-bcdf-0804f63f12f1)
+* Creates a structured and documented cybersecurity program 
+* Clearly defines cybersecurity roles and responsibilities 
+* Contains strong access control procedures 
+* Audits of 3rd party providers 
+* Includes awareness training requirements 
+* Mandates development of incident response procedures
 
 ## Drawbacks of DOL Best Practices
 
-![image](https://github.com/user-attachments/assets/1f66a9a9-0f06-486c-98f9-bd2f1262add7)
+* Expensive in dollar cost 
+   * Technical licensing 
+   * Employee salary/compensation
+
+* Expensive in manpower cost - lots of time spent on: 
+  * Configuring systems 
+  * performing assessments 
+  * Maintain adequate documentation 
+  * etc. 
+
