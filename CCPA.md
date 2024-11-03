@@ -59,13 +59,29 @@
 
 ## How easy/difficult is complying to CCPA 
 
-![image](https://github.com/user-attachments/assets/94c77f2a-0d6b-4736-b54b-cdeffa98ac3e)
+* Complying with the CCPA can be challenging for some organizations 
+* Data inventory and mapping can be difficult 
+* Complex out-out and consent requirements 
+* Consumer rights requested 
+* Third-party risk management
+
+![image](https://github.com/user-attachments/assets/771f6fcf-bd4a-4ec8-a6ef-dddebb492fb5)
 
 ## Benefits and Value of CCPA 
 
-![image](https://github.com/user-attachments/assets/6678f2a0-3271-4a54-9e9c-578baec94120)
+* CCPA give users more control over their personal data 
+* promotes transparency and holds companies more accountable when they are handling sensitive data
+* Encourages companies to invent in stronger security measures to avoid CCPA penalties
+* CCPA compliance could boost a company's reputation and help with customer loyalty 
+* Has raised awareness about privacy rights outside of California. 
 
 ## Potential Drawbacks/Weaknesses of CCPA 
 
-![image](https://github.com/user-attachments/assets/1810ab26-484a-41ab-9d49-8e233d4ee030)
+* CCPA only applies to organizations that do business in California 
+* Doesn't apply to nonprofit organizations, the government, and certain financial institutions  
+* California might have trouble enforcing it 
+* Most of the weaknesses/drawbacks seem to boil down to the act not going far enough in some regards and not being protected from being weakened. 
+* Businesses can obfuscate their forms for deleting or obtaining data. 
+
+
 
