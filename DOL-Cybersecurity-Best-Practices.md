@@ -88,3 +88,7 @@ Consequences of not being compliant can be detrimental, this can include up to h
   * Maintain adequate documentation 
   * etc. 
 
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
+
+
+
