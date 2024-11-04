@@ -32,7 +32,53 @@
 ## 5 HIPAA Rules
 
 * Security Rule 
+   * Establishes physical administrative and technical safeguards for protecting PHI. 
 * Privacy Rule 
+   * Limits who can access and disclose protected health information 
 * Breach Notification Rule 
+   * Requires organizations to notify affected individuals within 60 days of identifying a breach
 * Enforcement Rule 
+   * defines how investigations into complains and violations are made
 * Omnibus Rule 
+    * Gives patients greater control of who can access their health information. 
+
+## 7 steps to compliance 
+
+* Conduct a security risk assessment 
+* Implement safeguards 
+  * Administrative 
+  * Physical 
+  * Technical 
+* Designate an officer 
+* HIPAA training for those interacting with PHI 
+* Collect Business Associative Agreements (BAAs)
+   * Description 
+   * Assurance 
+   * Requirement 
+* establish notification process 
+* documentation of compliance 
+
+## Enforcement 
+* Compliance reviews 
+* Potential audits on entities 
+* Corrective action plans 
+* Civil and criminal penalties 
+
+
+![image](https://github.com/user-attachments/assets/0e1ab74d-0c80-4459-afd9-be3211899ea4)
+
+## Benefits 
+* Protection of Patient Privacy 
+* efficient healthcare coordination 
+* Encouraged Accountability 
+
+## Drawbacks 
+
+* Requires yearly risk assessments. If not done properly it may be a 6 figure lawsuit 
+* Businesses that handle PHI have to enter a HIPAA Compliant Business Associate Agreement 
+
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
+
+
+
+
