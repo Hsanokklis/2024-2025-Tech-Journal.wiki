@@ -49,13 +49,17 @@
 ## Benefits 
 
 * Builds trust between businesses & consumers
-
-* Provides a clear standard for businesses to follow.
-
+* Provides a clear standard for businesses to follow
 * Improves the overall strength of the EU in the modern world.
 
 
 ## Drawbacks 
+
+* Laws lag behind current problems.
+* Hard to enforce
+* Harder to comply as a smaller business.
+
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
 
 
 
