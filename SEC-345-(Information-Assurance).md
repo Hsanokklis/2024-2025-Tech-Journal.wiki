@@ -58,5 +58,6 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 * [[HIPAA]] 
 * [[NYDFS]]
 * [[PCI DSS]]
+* [[EU Cybersecurity Act]]
   
 
