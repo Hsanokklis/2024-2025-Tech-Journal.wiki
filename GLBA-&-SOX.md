@@ -22,7 +22,7 @@
 ## Who must comply 
 * any comany that offers finanacial goods and services 
 
-## Specific controls and reg7ulations 
+## Specific controls and regulations 
 * GBLA - right to know your data is going to be sold 
 * right to opt out 
 * right to know about the protection of your data 
@@ -39,22 +39,57 @@
 * prision sentence of up to 5 years 
 
 * SOX 
-& controled by the SEC
+& controlled by the SEC
 * can keep people from high positions in companies
 * can keep companies from stock exchange 
 
+## Ease of Compliance for GLBA and SOX 
 
-![image](https://github.com/user-attachments/assets/7e0d0ff2-f048-469d-8aa1-64b987f47f31)
+### SOX 
+* three requirements 
+  * Provide accurate financial reports certified by corporate executives 
+  * Implementing appropriate internal controls 
+  * Passing regular audits 
+* Can be intricate 
+* Audits need to be done yearly (costly) 
+
+### GBLA 
+* Requires company to have an information security system
+  * To ensure the security of information gathered/provided about their customers 
+  * To protect against potential threat actors/risks
+  * Can be expensive, but every company should have one nonetheless 
 
 ## Benefits of the SOX 
+* Heightened Investor Confidence in Financial Disclosures 
+  * Improves accuracy of Financial Statements 
+  * More willing to invest 
+  * negative effects of noncompliance 
+* Lowers incentive for Corporate Fraud 
+  * Large fines and sentences 
+* Improves Cybersecurity 
+  * Data Security Controls 
+* Protects Whistleblowers 
+  * Large Fines and Sentence
 
-![image](https://github.com/user-attachments/assets/8da6c1da-b47d-42b6-90c7-51eb495ebb7d)
-
-![image](https://github.com/user-attachments/assets/546fe5bd-6b51-40c0-bee9-56104ef02ea7)
+## Benefits of Gramm-Leach-Bliley
+* Financial Holding Companies (FHCs) 
+  * Cooperation 
+  * Reconstructing Financial Industry
+* Improved Company-Consumer Relations 
+  * Transparency 
+  * Customer Privacy 
+* Better Collaboration within the Finance Industry 
+  * Subsidiary Relations
 
 ## Negatives of GBLA 
-![image](https://github.com/user-attachments/assets/bd0710c1-c498-4a3e-96d8-d15514abdec7)
 
+* Riskier Financial Practices 
+   * Deposit Banking and Investment Banking 
+* 2008 Financial Crisis 
+* Glass-Steagall Protections 
+   * Separations of Banking
+
+_[back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-345-%28Information-Assurance%29)_
 
 
 
