@@ -59,5 +59,11 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 * [[NYDFS]]
 * [[PCI DSS]]
 * [[EU Cybersecurity Act]]
+
+# Week 10: GDPR Guest Speaker (Harpreet)
+
+[[Notes on presentation]] 
+
+
   
 
