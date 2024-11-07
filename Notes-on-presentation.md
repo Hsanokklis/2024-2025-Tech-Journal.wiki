@@ -52,5 +52,11 @@
       * Performance and functionality
       * Social networking (where the user was sent from ie facebook) 
 
+### How to collect cookies 
+
+* Inspect 
+* Dev Tools 
+
+![image](https://github.com/user-attachments/assets/65a5fd8b-6d8b-40f7-b0cb-bc4a3cad83dc)
 
 
