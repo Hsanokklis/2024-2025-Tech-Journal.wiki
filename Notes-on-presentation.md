@@ -20,6 +20,15 @@
 
 ![image](https://github.com/user-attachments/assets/bba270fe-e178-4594-b9df-0c3ee9f76557)
 
+### GDPA and CCPA/CPRA 
 
+**CCPA** 
+* does not require a legal reason for collecting data
+* only businesses that make over 25 million dollars  
 
+**GDPR** 
+* does require that you need to have a legal base for doing so 
+* applies to all companies 
+
+![image](https://github.com/user-attachments/assets/ca5813e0-1a98-426f-9fb3-956665cbf5de)
 
