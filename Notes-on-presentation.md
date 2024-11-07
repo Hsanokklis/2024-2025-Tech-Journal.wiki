@@ -18,6 +18,8 @@
 * fines when not compliant 
 * Applies to you if you process the personal data of EU citizens or residents or if you offer goods or services to such people. 
 
+![image](https://github.com/user-attachments/assets/bba270fe-e178-4594-b9df-0c3ee9f76557)
+
 
 
 
