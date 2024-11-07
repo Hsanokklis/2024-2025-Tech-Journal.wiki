@@ -60,7 +60,7 @@ _Click [here](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki) to go b
 * [[PCI DSS]]
 * [[EU Cybersecurity Act]]
 
-# Week 10: GDPR Guest Speaker (Harpreet)
+# Week 10: GDPR Guest Speaker (Harpreet Dheer-Dixon)
 
 [[Notes on presentation]] 
 
