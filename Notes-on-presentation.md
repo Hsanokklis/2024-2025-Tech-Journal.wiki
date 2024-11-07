@@ -1,0 +1,23 @@
+### About Harpreet 
+
+* Been in the field for 20 plus years 
+* finds job thrilling 
+* works for UVM health network 
+   * has team that designs network and team that deals with technical parts of networks
+* UVM health network has 7 or 8 hospitals 
+* Worked at NuHarbor as the IT and Security manager 
+* focus at health network is helping the community 
+
+### GDPR and US Businesses 
+
+* General Data Protection Regulation 
+* Toughest data privacy law in the world 
+* Drafted by the European Union 
+* Less specific product placement (data selling in the US lol)
+* Made in May 2019 
+* fines when not compliant 
+* Applies to you if you process the personal data of EU citizens or residents or if you offer goods or services to such people. 
+
+
+
+
