@@ -20,7 +20,7 @@
 
 ![image](https://github.com/user-attachments/assets/bba270fe-e178-4594-b9df-0c3ee9f76557)
 
-### GDPA and CCPA/CPRA 
+### GDPA VS CCPA/CPRA 
 
 **CCPA** 
 * does not require a legal reason for collecting data
@@ -31,4 +31,24 @@
 * applies to all companies 
 
 ![image](https://github.com/user-attachments/assets/ca5813e0-1a98-426f-9fb3-956665cbf5de)
+
+### GDPR Audits 
+
+* Best way to demonstrate compliance 
+   * review of data protection systems 
+* Data Protection Impact Assessment 
+
+### Why GDPR 
+
+* Cookies 
+   * Businesses can collect a lot of information based on cookies 
+   * information is collected secretly
+   * **Types of cookies:** 
+      * Session cookies 
+      * Persistent cookies  
+      * Essential cookies (geolocation)
+      * Advertising cookies (used for delivering targeted digital marketing) 
+      * Analytics cookies (quantitative, how long, page views, how many users on a webiste) 
+      * Performance and functionality
+      * Social networking (where the user was sent from ie facebook) 
 
