@@ -56,7 +56,9 @@
 
 * Inspect 
 * Dev Tools 
-
-![image](https://github.com/user-attachments/assets/65a5fd8b-6d8b-40f7-b0cb-bc4a3cad83dc)
+* Applications Tab 
+* Storage Tab 
+* Cookies 
+* select website you want to see cookies for 
 
 
