@@ -13,4 +13,8 @@ _**Disclaimer:** Some material may be copied from my notes, textbooks, online so
 
 ## Courses
 
-### [[TBD]]
+### [[SEC-350: Enterprise and Network Security Controls]]
+
+### [[NET-330: Network Design]]
+
+### [[SEC-335: Ethical Hacking and Penetration Testing]]
