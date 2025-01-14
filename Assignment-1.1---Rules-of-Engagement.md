@@ -10,7 +10,7 @@ This ensures that workstations are intact and are accessible for the following d
 
 ### Don’t hack your friends 
 
-Hacking someone’s workstation at school, or out in the wild can have severe consequences, either legally or with the school. Sections IV, XIV, of the Champlain College Student Code of Conduct specify rules of accessing information without access or unauthorized access, trespassing or misuse of physical or electronic access privileges, and tampering of software of others computers. Champain College 
+Hacking someone’s workstation at school, or out in the wild can have severe consequences, either legally or with the school. Sections IV, XIV, of the Champlain College Student Code of Conduct specify rules of accessing information without access or unauthorized access, trespassing or misuse of physical or electronic access privileges, and tampering of software of others computers. Any criminal activity will be at the discretion of law enforcement for further action both in college or outside of it.
 
 ### Don’t publicise the data
 
