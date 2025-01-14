@@ -1,3 +1,6 @@
+
+## [[Module 1: Passive Recon Weekly Notes]]
+
 ## 1.1
 
 ### [[Assignment 1.1 - Rules of Engagement]]
