@@ -1,3 +1,3 @@
-# [[Week 1:]] 
+# [[Module 1: Passive Recon]] 
 
-# Week 2: 
+# [[Module 2:]]
