@@ -1,3 +1,5 @@
+## [[Notes]] 
+
 ## Labs
 
 ### [[1.1 Routing and DMZ]] 
