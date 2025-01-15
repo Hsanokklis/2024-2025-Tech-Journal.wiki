@@ -1,5 +1,5 @@
 # TAKE SNAPSHOTS 
 
-## [[IP Assignments]] 
+## [[SEC-350 IP Assignments]] 
 
 ## [[Module 1: Introduction, Routing and DMZ]]
