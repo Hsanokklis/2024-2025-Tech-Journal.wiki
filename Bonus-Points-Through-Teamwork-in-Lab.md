@@ -2,4 +2,4 @@ To encourage collaboration and enhance our learning environment, I will be award
 
 
 
-_[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-350%3A-Enterprise-and-Network-Security-Controls)_
+_[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Introduction%2C-Routing-and-DMZ)_
