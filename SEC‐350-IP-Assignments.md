@@ -46,4 +46,6 @@
 
 * MGMT/28 ---> 172.16.200.12
 
+_[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-350:-Enterprise-and-Network-Security-Controls)_
+
 
