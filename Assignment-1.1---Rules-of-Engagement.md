@@ -20,4 +20,4 @@ The data that may be on these machines should stay within the class, on your ass
 
 In order to learn and make the most of this class, students should attempt class activities and work on their own before reaching out for help from other classmates or the professor. Additionally, students should make sure they are doing their own work rather than copying from someone else’s GitHub, or assignments. 
 
-
+_[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Passive-Recon)_
