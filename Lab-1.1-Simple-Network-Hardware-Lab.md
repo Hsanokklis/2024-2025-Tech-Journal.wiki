@@ -39,7 +39,38 @@ _This lab requires physical hardware!_
 * Under session - Select serial and change the COM port to the # from step 2: 
 * Click Open - Hit Enter and you have access 
 
-###
+> [!NOTE]  
+> * Subnet for Foster is 192.168.3.0/24 
+> * Subnet for Skiff is 192.168.1.0/24
+
+### Configure Appropriate IPs on the router FastEthernet Interfaces 
+
+### Configure appropriate IPs on the Laptop and Server (use Bootable Kali; see below) 
+
+### Ping server from laptop 
+
+*** 
+
+### Practice Saving Router config 
+
+* Go back Real-Time mode (clock) 
+* From Router: Config Tab: Save NVRAM 
+* Power Off Router - use power button 
+* Power back on - Check router config to make sure Interface IP's are still there 
+
+### Booting Classroom NUSC to Kali Linux 
+ 
+* Plug the USB Thumbdrive into the powered off workstation
+* Hit the F10 key during the NUC Splash Screen
+* From the Boot Menu – Select UEFI Vendor Product Code 2
+* Select “Live System (amd64)” (first option) from the menu
+* That will take you into a Live Kali Linux desktop
+* If needed:
+   * Username: kali
+   * Password: kali
+
+
+
 
 
 
