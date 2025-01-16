@@ -64,6 +64,12 @@ _This lab requires physical hardware!_
 > * Subnet for Foster is 192.168.3.0/24 
 > * Subnet for Skiff is 192.168.1.0/24
 
+### Foster and Skiff
+
+![{D51FBBF9-BD83-4433-B5AB-E4BF826678BF}](https://github.com/user-attachments/assets/efa1f681-cc4e-4181-820a-9299bcf56ad4)
+
+
+
 ![{D72BB04F-7F74-4433-9348-9215D9AA1673}](https://github.com/user-attachments/assets/960498b4-de19-4e2f-9830-806e892395dd)
 
 
