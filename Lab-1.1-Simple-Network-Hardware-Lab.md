@@ -77,6 +77,11 @@ _This lab requires physical hardware!_
 `show ip interface` 
 `no shutdown` - default is down even with an ip address
 
+![{571D9553-0F9D-496C-9774-D205D14CE188}](https://github.com/user-attachments/assets/6b5d6b3c-fa6f-4aa7-ad4c-6de4a38bea0c)
+
+
+
+
 ### Configure Appropriate IPs on the router FastEthernet Interfaces 
 
 ### Configure appropriate IPs on the Laptop and Server (use Bootable Kali; see below) 
