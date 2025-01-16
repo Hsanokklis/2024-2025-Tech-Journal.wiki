@@ -12,7 +12,7 @@
 
 ### [[Assignment 1.1 IP Addressing Assignment]] 
 
-[Back](
+[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/NET-330%3A-Network-Design)
 
 
 
