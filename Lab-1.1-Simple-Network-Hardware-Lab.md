@@ -29,6 +29,8 @@ _This lab requires physical hardware!_
 >  * a hardware interface on a computer that allows user to conenct external devices and transfer data 
 > 
 > ![{46091B70-83FB-4805-AE40-B00B6B92B5BA}](https://github.com/user-attachments/assets/a691849c-4d57-414f-85ce-f08c374ec8e3)
+> 
+> PuTTY calleds USB COM ports (USB is serial)
 
 * Power on switch (plug it in if not already running) 
 * Open Putty on workstation 
