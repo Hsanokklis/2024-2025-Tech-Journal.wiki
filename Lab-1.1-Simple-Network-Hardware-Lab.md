@@ -9,6 +9,7 @@
 _This lab requires physical hardware!_
 
 * 1841 router 
+  * [reset cisco router 1841 reset password](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
 * 2960 switches (small netgear switches)
 * Laptop/Server (Foster workstations booted to Kali Linux thumbdrives)
 
@@ -31,6 +32,7 @@ _This lab requires physical hardware!_
 
 * Power on switch (plug it in if not already running) 
 * Open Putty on workstation 
+  * `CTRL+Break` used to send a break signal 
 * Under Connection - Go to Serial and enter the following: 
    * Serial Line to Connect: _COM port from Step 2_ 
    * Bits per sec: 9600 
