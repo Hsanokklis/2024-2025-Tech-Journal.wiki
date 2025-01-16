@@ -72,6 +72,10 @@ _This lab requires physical hardware!_
 
 ![{D72BB04F-7F74-4433-9348-9215D9AA1673}](https://github.com/user-attachments/assets/960498b4-de19-4e2f-9830-806e892395dd)
 
+![{C6CFD029-83E9-4866-A1C7-F36AA4DBA121}](https://github.com/user-attachments/assets/9516753c-799d-46d7-9d94-360137ec45c4)
+
+`show ip interface` 
+`no shutdown` - default is down even with an ip address
 
 ### Configure Appropriate IPs on the router FastEthernet Interfaces 
 
