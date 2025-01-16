@@ -25,10 +25,16 @@ _This lab requires physical hardware!_
 * Plug serial console cable (blue light) into USB port on Workstation 
 * Open Device Manager to see what COM port it is using: 
 
+![{FD3EC02C-3B39-45ED-9FE2-EBC60077BBBC}](https://github.com/user-attachments/assets/2e52959f-7e34-47e8-a0e5-45585152ea53)
+![{790DB826-4759-41DB-B243-3B201B96015F}](https://github.com/user-attachments/assets/10014352-0996-4de9-ba27-eba11cdfe590)
+
+
 > COM --> Communications port 
 >  * a hardware interface on a computer that allows user to conenct external devices and transfer data 
 > 
 > ![{46091B70-83FB-4805-AE40-B00B6B92B5BA}](https://github.com/user-attachments/assets/a691849c-4d57-414f-85ce-f08c374ec8e3)
+
+
 > 
 > PuTTY calleds USB COM ports (USB is serial)
 
@@ -42,12 +48,24 @@ _This lab requires physical hardware!_
    * Parity: none 
    * Stop bits: 1 
    * Flow control: 1 
+
+![{F1575131-EBFF-428B-9017-784118C83E03}](https://github.com/user-attachments/assets/c780effb-d361-47cd-afdc-9116ca338368)
+
 * Under session - Select serial and change the COM port to the # from step 2: 
 * Click Open - Hit Enter and you have access 
+
+![{2965C761-3DA9-41C3-AB36-65DDF8637A9A}](https://github.com/user-attachments/assets/1953975e-5761-4a30-a199-c97902bc275c)
+
+![{08B513DB-685C-4A83-97A9-32E5620ABF60}](https://github.com/user-attachments/assets/28872a0c-f3fe-4a14-9c96-3db3a77834ef)
+
+![{5AD404C6-7524-4B6A-B539-02D32E2EEA00}](https://github.com/user-attachments/assets/cddfea0a-4ffc-4ad1-b7cc-8b81798df864)
 
 > [!NOTE]  
 > * Subnet for Foster is 192.168.3.0/24 
 > * Subnet for Skiff is 192.168.1.0/24
+
+![{D72BB04F-7F74-4433-9348-9215D9AA1673}](https://github.com/user-attachments/assets/960498b4-de19-4e2f-9830-806e892395dd)
+
 
 ### Configure Appropriate IPs on the router FastEthernet Interfaces 
 
