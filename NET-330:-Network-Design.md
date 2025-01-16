@@ -14,4 +14,6 @@
 > * How to integrate various technologies into an existing network.
 > * Text(s) and Technology Requirements
 
+_[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki)_
+
 
