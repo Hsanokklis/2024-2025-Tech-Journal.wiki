@@ -4,17 +4,21 @@
 
 ### This is our first time working with physical hardware! The goal of this assignment is to set up a simple network and be able to ping between 2 computers via a switch and router. This lab is taking packet tracer and bringing it to life. 
 
+### Lab Partners: Matthew Compton and Savannah Ciak
+
 ***
 
 <details>
 <summary><h2>Network Diagram</h2></summary>
 
-![{650371CD-C3F1-44C5-A801-900BABB08F9F}](https://github.com/user-attachments/assets/4581aead-cd54-416a-b29c-e52e045bfe8e)
+![image](https://github.com/user-attachments/assets/9e81d431-2e08-4520-a72d-70b49a712a26)
+
+_Labeling done by Savannah Ciak_
 
 </details>
 
 <details>
-<summary><h2>Physical Hardware Setup and Equpitment </h2></summary>
+<summary><h2>Physical Hardware Setup and Equipment</h2></summary>
 
 ![image](https://github.com/user-attachments/assets/66540d53-a1f4-40d1-9306-0b131e1b5c87)
  
