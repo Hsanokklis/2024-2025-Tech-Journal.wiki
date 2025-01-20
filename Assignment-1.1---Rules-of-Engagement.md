@@ -46,6 +46,9 @@ The part of NASA's pen testing plan that I don't think we are going to be going 
 
 ### Identify 2 rules that may limit the testers from fully identifying all potential vulnerabilities. Breifly explain why NASA requires these limitations. 
 
+**Rule 1:** _A full network scan will not be performed. A targeted network scan will be completed and limited to the subnets and targeted hosts, so as to control and further minimize load on the network infrastructure. Configurations of the boundary/edged routers at the points of interface of these systems with the rest of the NASA network will be checked, however. [Third party) will refrain from any denial-of-service attempts._
+
+**Rule 2:** _Any procedures that have potential negative impact on network traffic or interruption will be avoided. Where necessary to demonstrate to NASA the full nature and extent of a vulnerability, such procedure will either be performed during off-peak hours or will be demonstrated on a NASA test system configured to simulate the live network environment._
 
 
 _[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Passive-Recon)_
