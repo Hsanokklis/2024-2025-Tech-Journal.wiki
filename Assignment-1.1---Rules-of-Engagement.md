@@ -29,20 +29,22 @@ The focus and intent of the steps highlighted in Section 1.5.2 (a-i) Conducting 
   * Report found vulnerabilities and recommendations on how to fix them 
 
 
-The way our class is laid out, we are going to do a deep dive into each of those 4 steps. This means learning about different tools and methods a pen tester might use during a test of a system. Below are the steps highlighted NASA's pen testing plan: 
+The way our class is laid out, we are going to do a deep dive into each of those 4 steps. This means learning about different tools and methods a pen tester might use during a test of a system. Below are the steps highlighted in NASA's pen testing plan: 
 
 * Planning and Enumeration 
+  * Defining scope, developing rules of engagement, and setting up boundaries of the testing
 * Vulnerability Analysis 
+   * Searching for vulnerabilities through various attack vectors. 
 * Penetration Testing 
+   * Exploiting found vulnerabilities and recording them with recommendations on how they can be patched. 
 
-
-
+The part of NASA's pen testing plan that I don't think we are going to be going over as much is the defining of scope and the pre-planning of the test. Otherwise, the attack methodology in NASA's plan is very similar to what we will be learning in class. 
 
 > Source: https://inldigitallibrary.inl.gov/sites/sti/sti/3494179.pdf
 
 ## Question 3: Review Appendix B Rules to be followed
 
-### Identify 2 rules that may limit the testers from fully identifying all potential vulnerabilities. Breifly explain why NAS requires these limitations. 
+### Identify 2 rules that may limit the testers from fully identifying all potential vulnerabilities. Breifly explain why NASA requires these limitations. 
 
 
 
