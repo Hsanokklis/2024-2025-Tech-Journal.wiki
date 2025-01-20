@@ -1,19 +1,35 @@
 [Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1---IP-Review)
 
-## Network Diagram 
+## Assignment details: 
+
+### This is our first time working with physical hardware! The goal of this assignment is to set up a simple network and be able to ping between 2 computers via a switch and router. This lab is taking packet tracer and bringing it to life. 
+
+***
+
+<details>
+<summary><h2>Network Diagram</h2></summary>
 
 ![{650371CD-C3F1-44C5-A801-900BABB08F9F}](https://github.com/user-attachments/assets/4581aead-cd54-416a-b29c-e52e045bfe8e)
 
-## Equiptment
+</details>
 
-_This lab requires physical hardware!_
+<details>
+<summary><h2>Physical Hardware Setup and Equpitment </h2></summary>
+
+![image](https://github.com/user-attachments/assets/66540d53-a1f4-40d1-9306-0b131e1b5c87)
+ 
+_Diagram by Savannah Ciak_
 
 * 1841 router 
-  * [reset cisco router 1841 reset password](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
 * 2960 switches (small netgear switches)
 * Laptop/Server (Foster workstations booted to Kali Linux thumbdrives)
+* Cabling
 
-![{73B663EB-DF9D-435F-8372-9289A60E843F}](https://github.com/user-attachments/assets/c0e436c1-2c04-47a0-b95f-86f59d94dd68)
+> ![{73B663EB-DF9D-435F-8372-9289A60E843F}](https://github.com/user-attachments/assets/c0e436c1-2c04-47a0-b95f-86f59d94dd68)
+
+
+</details>
+
 
 
 ## Connections 
