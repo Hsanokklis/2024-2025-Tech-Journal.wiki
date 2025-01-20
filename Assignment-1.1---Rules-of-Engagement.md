@@ -54,10 +54,11 @@ To the best of their abilities, penetration testers attempt to emulate the attac
 
 ## Question 4: What is War Dialing? 
 
-War dialing is a technique used in hacking to find network-connected devices by dialing a range of phone numbers. 
+War dialing is a technique used in hacking to find network-connected devices by dialing a range of phone numbers. War dialing specifically looks for modems, which connect devices to an ISP. Even though modems are somewhat outdated technology, some enterprises still use them in their networking infrastructure, particularly if they haven't updated the networking infrastructure in a while. 
 
 > Sources: 
 > * https://youtu.be/OCF68Fhh-lg?feature=shared
 > * https://bluegoatcyber.com/blog/what-is-war-dialing/
+> * https://www.verizon.com/about/blog/modem-vs-router
 
 _[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Passive-Recon)_
