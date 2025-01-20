@@ -44,7 +44,7 @@ _This shows the foster switch (on the left) and the skiff switch (on the right) 
 </details>
 
 <details>
-<summary><h2>Connections</h2></summary>
+<summary><h2>Connections and PuTTY</h2></summary>
 
 ### Use Ethernet cables to connect gear
 * Use ethernet ports on the 1841 (and not the serial ports) 
@@ -54,9 +54,6 @@ _This shows the foster switch (on the left) and the skiff switch (on the right) 
 * Open `Device Manager` to see what `COM port` it is using: 
 
 ![{790DB826-4759-41DB-B243-3B201B96015F}](https://github.com/user-attachments/assets/10014352-0996-4de9-ba27-eba11cdfe590)
-
-
-</details>
 
 * Power on switch (plug it in if not already running) 
 * Open Putty on workstation 
@@ -76,59 +73,73 @@ _This shows the foster switch (on the left) and the skiff switch (on the right) 
 
 ![{2965C761-3DA9-41C3-AB36-65DDF8637A9A}](https://github.com/user-attachments/assets/1953975e-5761-4a30-a199-c97902bc275c)
 
+## ANSWER NO TO INITIAL CONFIGURATION DIALOG
 ![{08B513DB-685C-4A83-97A9-32E5620ABF60}](https://github.com/user-attachments/assets/28872a0c-f3fe-4a14-9c96-3db3a77834ef)
+
+### The # means the system is booting up
 
 ![{5AD404C6-7524-4B6A-B539-02D32E2EEA00}](https://github.com/user-attachments/assets/cddfea0a-4ffc-4ad1-b7cc-8b81798df864)
 
-> [!NOTE]  
-> * Subnet for Foster is 192.168.3.0/24 
-> * Subnet for Skiff is 192.168.1.0/24
+* Foster laptop (Savannah’s Kali) is on the 192.168.3.0/24 network.
+   * The fast ethernet port on the router was assigned as fa0/0 192.168.3.1/24 (aka default gateway), and the foster laptop was assigned 192.168.3.2/24
+* Skiff server (Matt’s Kali) is on the 192.168.1.0/24 network.
+  * The fast ethernet port on the router was assigned as fa0/1 192.168.1.1/24 (aka default gateway), and the skiff server was assigned 192.168.1.2/24.
 
-### Foster and Skiff
+### Ip Configurations on Router
 
-![{D51FBBF9-BD83-4433-B5AB-E4BF826678BF}](https://github.com/user-attachments/assets/efa1f681-cc4e-4181-820a-9299bcf56ad4)
+```
+enable
+config
+interface fastethernet 0/0
+ip address 192.168.3.1 255.255.255.0
+exit
+interface fastethernet 0/1
+ip address 192.168.1.1 255.255.255.0
+exit 
+end
+```
 
+### Ip Configurations on Kali 
 
+Configure Kali IP settings in `nmtui` 
 
-![{D72BB04F-7F74-4433-9348-9215D9AA1673}](https://github.com/user-attachments/assets/960498b4-de19-4e2f-9830-806e892395dd)
+![image](https://github.com/user-attachments/assets/bfa2af5e-f52c-44db-8c9b-223e5462756b)
 
-![{C6CFD029-83E9-4866-A1C7-F36AA4DBA121}](https://github.com/user-attachments/assets/9516753c-799d-46d7-9d94-360137ec45c4)
+* run `sudo systemctl restart network`
+* Use `ip a` and `ipconfig` to check that changes have been saved
 
-`show ip interface` 
-`no shutdown` - default is down even with an ip address
-
-![{571D9553-0F9D-496C-9774-D205D14CE188}](https://github.com/user-attachments/assets/6b5d6b3c-fa6f-4aa7-ad4c-6de4a38bea0c)
-
-
-
-
-### Configure Appropriate IPs on the router FastEthernet Interfaces 
-
-### Configure appropriate IPs on the Laptop and Server (use Bootable Kali; see below) 
 
 </details>
 
-### Ping server from laptop 
+<details>
+<summary><h2>Ping server from laptop </h2></summary>
 
-*** 
+Once the Kali machines have been configured, they should be able to ping one another (via IP address only since we do not have a DNS setup).
 
-### Practice Saving Router config 
+![image](https://github.com/user-attachments/assets/0178dcf1-822a-4c9f-af69-026d262a95d9)
 
-* Go back Real-Time mode (clock) 
-* From Router: Config Tab: Save NVRAM 
-* Power Off Router - use power button 
-* Power back on - Check router config to make sure Interface IP's are still there 
+Successful ping: 
+* Foster Laptop (192.168.3.2)
+* Foster default gateway (192.168.3.1)
+* Skiff default gateway (192.168.1.1)
 
-### Booting Classroom NUSC to Kali Linux 
+* Foster Server was able to successfully ping:
+* Foster default gateway (192.168.3.1)
+* Skiff Server (192.168.1.2)
+
+![image](https://github.com/user-attachments/assets/16790c94-522b-463c-83d7-12ace4890210)
+
+
+
+</details>
+
+
+
+
+
+
  
-* Plug the USB Thumbdrive into the powered off workstation
-* Hit the F10 key during the NUC Splash Screen
-* From the Boot Menu – Select UEFI Vendor Product Code 2
-* Select “Live System (amd64)” (first option) from the menu
-* That will take you into a Live Kali Linux desktop
-* If needed:
-   * Username: kali
-   * Password: kali
+
 
 
 
