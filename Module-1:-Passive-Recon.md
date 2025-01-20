@@ -12,8 +12,5 @@
 ### [[Assignment 1.2 - Google Remote Desktop Access]]
 ### [[Activity 1.2 Passive Recon Group Activity]] 
 
-## 1.3 
-
-### [[Assignment 1.3 - Tech Journal Week 1]]
 
 _[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/SEC-335%3A-Ethical-Hacking-and-Penetration-Testing)_
