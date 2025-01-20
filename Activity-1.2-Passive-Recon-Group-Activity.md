@@ -1,3 +1,5 @@
+_[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Passive-Recon)_
+
 ## Assignment Description: 
 
 ### Partners: Ainsley and Liam
@@ -105,4 +107,3 @@ _Now using exiftool we can look at the metadata that these pdfs retained. We can
 
 
 
-_[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Passive-Recon)_
