@@ -6,6 +6,8 @@ This is our first time working with physical hardware! The goal of this assignme
 
 **Lab Partners:** Matthew Compton and Savannah Ciak
 
+_Lab notes were borrowed from [Savannahs](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Simple-Hardware-Lab) Tech journal entry_
+
 ***
 
 <details>
@@ -45,6 +47,15 @@ _This shows the foster switch (on the left) and the skiff switch (on the right) 
 
 <details>
 <summary><h2>Connections and PuTTY</h2></summary>
+
+### Booting Classroom Workstations to Kali Linux USBs
+
+1. Plug the USB Thumbdrive into the powered off workstation
+1. Hit the F10 key during the NUC Splash Screen
+1. From the Boot Menu – Select UEFI Vendor Product Code 2
+1. Select “Live System (amd64)” (first option) from the menu
+1. That will take you into a Live Kali Linux desktop
+
 
 ### Use Ethernet cables to connect gear
 * Use ethernet ports on the 1841 (and not the serial ports) 
