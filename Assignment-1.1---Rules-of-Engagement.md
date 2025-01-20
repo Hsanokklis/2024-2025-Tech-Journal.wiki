@@ -26,8 +26,14 @@ The focus and intent of the steps highlighted in Section 1.5.2 (a-i) Conducting 
 * Exploitation 
   * Attempt to exploit vulnerabilities found 
 * Reporting 
-  * Report found vulnerabilites, and recommendations on how to fix them 
+  * Report found vulnerabilities and recommendations on how to fix them 
 
+
+The way our class is laid out, we are going to do a deep dive into each of those 4 steps. This means learning about different tools and methods a pen tester might use during a test of a system. Below are the steps highlighted NASA's pen testing plan: 
+
+* Planning and Enumeration 
+* Vulnerability Analysis 
+* Penetration Testing 
 
 
 
