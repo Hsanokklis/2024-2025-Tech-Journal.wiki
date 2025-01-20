@@ -36,9 +36,10 @@
 
 * log out of your Kali VM 
 
-#Deliverable 1: Log into kali via remote desktop on your host computer! 
+# Deliverable 1: Log into kali via remote desktop on your host computer! 
 
 
+![image](https://github.com/user-attachments/assets/1d3ce760-0519-46ed-831f-e1a6331e9396)
 
 
 
