@@ -17,6 +17,8 @@ https://drive.google.com/file/d/1gJ0kd97Vg-MJxw_sfppeUCki8d0tYe8f/view?usp=shari
 
 ## Question 3: Review Appendix B Rules to be followed
 
-### Identify 2 tules that
+### Identify 2 rules that may limit the testers from fully identifying all potential vulnerabilities. Breifly explain why NAS requires these limitations. 
+
+
 
 _[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Passive-Recon)_
