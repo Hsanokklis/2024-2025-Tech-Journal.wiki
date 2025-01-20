@@ -2,9 +2,9 @@
 
 ## Assignment details: 
 
-### This is our first time working with physical hardware! The goal of this assignment is to set up a simple network and be able to ping between 2 computers via a switch and router. This lab is taking packet tracer and bringing it to life. 
+This is our first time working with physical hardware! The goal of this assignment is to set up a simple network and be able to ping between 2 computers via a switch and router. This lab is taking packet tracer and bringing it to life. 
 
-### Lab Partners: Matthew Compton and Savannah Ciak
+**Lab Partners:** Matthew Compton and Savannah Ciak
 
 ***
 
@@ -24,6 +24,8 @@ _Labeling done by Savannah Ciak_
  
 _Diagram by Savannah Ciak_
 
+_This shows the foster switch (on the left) and the skiff switch (on the right) on top of the 1841 router. The router was connected to a Windows machine using a USB console cable, and configured using Putty (see the light purple cable)._
+
 * 1841 router 
 * 2960 switches (small netgear switches)
 * Laptop/Server (Foster workstations booted to Kali Linux thumbdrives)
@@ -31,32 +33,30 @@ _Diagram by Savannah Ciak_
 
 > ![{73B663EB-DF9D-435F-8372-9289A60E843F}](https://github.com/user-attachments/assets/c0e436c1-2c04-47a0-b95f-86f59d94dd68)
 
+> ### Important Note about COM ports: 
+> * We are not using COM ports for this lab
+> * PuTTy calls USB, COM ports. (USB is serial)
+> COM POrts are a hardware interface on a computer that allows user to connect external devices and transfer data. The diagram below are the COM ports used on older routers, but our router does not have these ports: 
+> 
+> ![{46091B70-83FB-4805-AE40-B00B6B92B5BA}](https://github.com/user-attachments/assets/a691849c-4d57-414f-85ce-f08c374ec8e3)
+
 
 </details>
 
-
-
-## Connections 
+<details>
+<summary><h2>Connections</h2></summary>
 
 ### Use Ethernet cables to connect gear
 * Use ethernet ports on the 1841 (and not the serial ports) 
 
 ### Console into the 1841 using a USB console cable and Putty: 
 * Plug serial console cable (blue light) into USB port on Workstation 
-* Open Device Manager to see what COM port it is using: 
+* Open `Device Manager` to see what `COM port` it is using: 
 
-![{FD3EC02C-3B39-45ED-9FE2-EBC60077BBBC}](https://github.com/user-attachments/assets/2e52959f-7e34-47e8-a0e5-45585152ea53)
 ![{790DB826-4759-41DB-B243-3B201B96015F}](https://github.com/user-attachments/assets/10014352-0996-4de9-ba27-eba11cdfe590)
 
 
-> COM --> Communications port 
->  * a hardware interface on a computer that allows user to conenct external devices and transfer data 
-> 
-> ![{46091B70-83FB-4805-AE40-B00B6B92B5BA}](https://github.com/user-attachments/assets/a691849c-4d57-414f-85ce-f08c374ec8e3)
-
-
-> 
-> PuTTY calleds USB COM ports (USB is serial)
+</details>
 
 * Power on switch (plug it in if not already running) 
 * Open Putty on workstation 
@@ -105,6 +105,8 @@ _Diagram by Savannah Ciak_
 ### Configure Appropriate IPs on the router FastEthernet Interfaces 
 
 ### Configure appropriate IPs on the Laptop and Server (use Bootable Kali; see below) 
+
+</details>
 
 ### Ping server from laptop 
 
