@@ -50,5 +50,14 @@ The part of NASA's pen testing plan that I don't think we are going to be going 
 
 **Rule 2:** _Any procedures that have potential negative impact on network traffic or interruption will be avoided. Where necessary to demonstrate to NASA the full nature and extent of a vulnerability, such procedure will either be performed during off-peak hours or will be demonstrated on a NASA test system configured to simulate the live network environment._
 
+To the best of their abilities, penetration testers attempt to emulate the attack methodology of malicious actors. Since testers are under contract and have a defined scope and rules they must abide by, they are often times not able to test networks, systems, or environments in the same way malicious actors would. Rule 1 above states that a full network scan will not be performed. A malicious actor would not need to follow this rule and thus may gain insight into vulnerabilities that testers cannot. The reasoning for this limitation is to "further minimize load on the network infrastructure.". This would make it so that the systems are not down/lagging for an extended period of time and business can function as normal. Rule 2 above states that any procedures that have a potential negative impact on network traffic or interruption will be avoided. As mentioned in rule 1, the testers are not to perform DDoS attacks, and rule 2 further iterates this point and stresses that other procedures that have the same effect should be avoided as well. Rule 2 has the same rational as rule 1, limiting system downtime and allowing business functionality to continue as normal. 
+
+## Question 4: What is War Dialing? 
+
+War dialing is a technique used in hacking to find network-connected devices by dialing a range of phone numbers. 
+
+> Sources: 
+> * https://youtu.be/OCF68Fhh-lg?feature=shared
+> * https://bluegoatcyber.com/blog/what-is-war-dialing/
 
 _[Back](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Module-1%3A-Passive-Recon)_
