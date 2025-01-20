@@ -130,6 +130,22 @@ Successful ping:
 ![image](https://github.com/user-attachments/assets/16790c94-522b-463c-83d7-12ace4890210)
 
 
+</details>
+
+<details>
+<summary><h2>Resert Startup to Default</h2></summary>
+
+* From putty, press `ctrl-break` while the router starts booting
+* At the ROMMON prompt, type `confreg 0x2142`
+* At the ROMMON prompt, type reset to `restart` the router
+* When the router offers to go through setup, type `no`
+* At the `Router>` prompt, type `enable` to enter the privileged enable mode
+* At the `Router` prompt, type copy `running-config startup-config`
+* At the `Router# prompt`, type `config t`
+* At the config prompt, type `config-register 0x2102`
+* Type `exit` to leave config mode
+* Type `write memory` to create a configuration
+* Type `reload` to reload
 
 </details>
 
