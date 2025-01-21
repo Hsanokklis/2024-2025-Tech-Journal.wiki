@@ -5,7 +5,7 @@ _**Disclaimer:** Some material may be copied from my notes, textbooks, online so
 ***
 
 >[!WARNING]
-> All updated content will now be in my new gitbook! You can find it here
+> All updated content will now be in my new gitbook! You can find it here https://hannelore-sanokklis.gitbook.io/hannelore-sanokklis/
 
  
 # Fall 2024
